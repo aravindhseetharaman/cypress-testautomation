@@ -1,0 +1,22 @@
+{
+  "name": "cypress-bdd-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress + Cucumber (BDD) practice framework",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed --browser chrome --no-exit",
+    "test:ui": "cypress run --env tags=@ui",
+    "test:api": "cypress run --env tags=@api",
+    "test:smoke": "cypress run --env tags=@smoke",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^22.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.0",
+    "@types/node": "^22.0.0",
+    "cypress": "^14.5.4",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  }
+}

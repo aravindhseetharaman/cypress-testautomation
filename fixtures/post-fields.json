@@ -1,0 +1,3 @@
+{
+  "requiredFields": ["userId", "id", "title", "body"]
+}

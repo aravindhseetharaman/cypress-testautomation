@@ -1,0 +1,7 @@
+{
+  "stepDefinitions": ["bdd/step_definitions/**/*.ts"],
+  "html": {
+    "enabled": true,
+    "output": "reports/cucumber-report.html"
+  }
+}
