@@ -56,3 +56,6 @@ A day gets you reading and changing this framework. It does not get you writing 
 
 updated the readme.md by someone....
 
+added tests for api tests...
+
+
