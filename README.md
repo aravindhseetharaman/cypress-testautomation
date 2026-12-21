@@ -54,5 +54,9 @@ Read `agent/skills.md` for the folder map and the rules.
 A day gets you reading and changing this framework. It does not get you writing a framework from nothing. That takes weeks of practice.
 # cypress-testautomation
 
+updated the readme.md by someone....
 
-updating the readme.md file...by someone....
+added tests for api tests...
+dddd
+
+
