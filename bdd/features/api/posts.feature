@@ -21,3 +21,7 @@ Feature: Posts API
     When I request post number 2
     Then the response status should be 200
     And the post should have the fields "userId, id, title, body"
+
+    
+
+
