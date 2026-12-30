@@ -1,4 +1,5 @@
 import { Given,When,Then } from "@badeball/cypress-cucumber-preprocessor";
+// added comments
 Given("the user is in the login page",()=>{
     cy.visit("https://the-internet.herokuapp.com/login")
 })
