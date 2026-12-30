@@ -9,8 +9,8 @@ Background:
 Given I am logged in
 
 @smoke
-Scenario:Log out returs to login page
+Scenario:Log out returns to login page
 When I Logout
 Then I should be on the login page
-And I should see the message  "You logged out"
+And I should see the message "You logged out"
 
