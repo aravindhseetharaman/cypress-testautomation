@@ -1,7 +1,7 @@
 import { Given,When,Then } from "@badeball/cypress-cucumber-preprocessor";
 import { myLoginPage } from "../../commands/pages/MyLoginPage";
 import { mySecondPage } from "../../commands/pages/MySecondPage";
-// added comments
+ 
 Given("the user is in the login page",()=>{
     myLoginPage.open();
 })
